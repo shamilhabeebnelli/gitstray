@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="gitstray logo: letter N drawn as a git branch graph, the last commit marked orange because it never left this machine">
+<rect width="256" height="256" rx="44" fill="#14202e"/>
+<path d="M80 196V60" stroke="#e8eef6" stroke-width="16" stroke-linecap="round" fill="none"/>
+<path d="M80 60L176 196" stroke="#e8eef6" stroke-width="16" stroke-linecap="round" fill="none"/>
+<path d="M176 196L176 60" stroke="#5b7090" stroke-width="16" stroke-linecap="round" stroke-dasharray="2 24" fill="none"/>
+<circle cx="80" cy="60" r="17" fill="#14202e" stroke="#e8eef6" stroke-width="10"/>
+<circle cx="80" cy="196" r="17" fill="#14202e" stroke="#e8eef6" stroke-width="10"/>
+<circle cx="176" cy="60" r="17" fill="#14202e" stroke="#5b7090" stroke-width="10"/>
+<circle cx="176" cy="196" r="17" fill="#f0883e" stroke="#f0883e" stroke-width="10"/>
+</svg>
