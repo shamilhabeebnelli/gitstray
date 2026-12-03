@@ -56,4 +56,4 @@ It is read-only: it runs `git status`, `git remote`, `git rev-list`, `git for-ea
 sh test.sh
 ```
 
-MIT licensed.
+Licensed under the GNU Lesser General Public License v3.0 or later (see [COPYING](COPYING) for GPL-3.0 and [COPYING.lesser](COPYING.lesser) for LGPL-3.0). Copyright (c) 2026 shamilhabeebnelli.
